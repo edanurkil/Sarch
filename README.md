@@ -2,7 +2,9 @@
 
 Sarch adı “self archive” ifadesinden gelir: okuduğun kitapları, izlediğin filmleri ve dizileri kişisel arşivinde bir araya getirir. Türkçe arayüzlü bu React uygulaması, hikâyelerini tek yerde saklamanı sağlar.
 
-![Sarch koleksiyon ekranı](./screenshots/dashboard.png)
+<p align="center">
+  <img src="./screenshots/dashboard.png" alt="Sarch koleksiyon ekranı" width="720" />
+</p>
 
 ## Geliştirme
 
