@@ -6,22 +6,6 @@ Sarch adı “self archive” ifadesinden gelir: okuduğun kitapları, izlediği
   <img src="./screenshots/dashboard.png" alt="Sarch koleksiyon ekranı" width="720" />
 </p>
 
-## Geliştirme
-
-Node.js 20.19+ veya 22.12+ gerekir.
-
-```bash
-npm install
-npm run dev
-```
-
-Üretim derlemesini doğrulamak ve yerel önizlemeyi başlatmak için:
-
-```bash
-npm run build
-npm run preview
-```
-
 ## Özellikler
 
 - Kitap, film ve dizi ekleme, listeleme, düzenleme ve silme
@@ -36,6 +20,3 @@ npm run preview
 - Otomatik yerel kayıt; veriler tarayıcıda ve bu cihazda saklanır
 - Küçük ekranlara uyumlu arayüz ve klavye erişimi
 
-## Yayına alma
-
-Netlify’da build komutunu `npm run build`, yayın klasörünü `dist` olarak ayarla. Projeyi kendi GitHub hesabında public depoya gönder ve Netlify’a bağla. Yayın bağlantını proje teslim formunda paylaş.
